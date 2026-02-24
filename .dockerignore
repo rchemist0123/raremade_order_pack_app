@@ -1,0 +1,8 @@
+__pycache__
+.web
+.venv
+venv
+*.pyc
+.git
+.gitignore
+assets

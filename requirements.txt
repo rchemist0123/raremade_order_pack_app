@@ -1,0 +1,9 @@
+reflex
+polars
+requests
+bcrypt
+pybase64
+xlsx2csv
+fastexcel
+openpyxl
+reflex==0.8.13
